@@ -42,6 +42,12 @@
         setOpen(false);
       }
     });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth >= 840 && nav.classList.contains("is-open")) {
+        setOpen(false);
+      }
+    });
   }
 
   /* ------------------------------------------------------------------
